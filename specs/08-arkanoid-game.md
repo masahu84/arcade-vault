@@ -1,6 +1,6 @@
 # SPEC 08 — Integración del juego Arkanoid
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** 06-games-table-leaderboard-supabase
 > **Fecha:** 2026-05-18
 > **Objetivo:** Integrar el juego Arkanoid (canvas puro) como nuevo juego jugable en la
